@@ -28,33 +28,31 @@ Credit to [aidrum](https://github.com/aidrum/peggle-enhanced) for the Peggle iOS
 |---|---|
 | Touchscreen | Touchscreen controls explained in the in-game help section. |
 | CROSS (X) | Shoot the pegs! Also selects buttons. |
-| SQUARE | Activates fast forward. |
+| SQUARE | Activates fast forward (or slo-mo in replays). |
 | TRIANGLE | Activates zoom-in. Also saves replay videos. |
 | CIRCLE | Views replays. Also back for navigation. |
 | START | Pauses the game. |
-| SELECT | ??? |
+| SELECT | Pauses the game. |
 | Left Stick | Aim the ball launcher. | 
 | Right Stick | Slowly aim the ball launcher. |
 | D-PAD | Another alternative option for aiming. Tap quickly for a nudge. |
 | L/R BUTTONS | Also slowly aims the ball launcher. |
 
-Current language options include English, French, Spanish, German, Italian, Swedish, or Portuguese.
-
-[README IS WORK IN PROGRESS FROM THIS POINT FORWARD].
+Current language options include English, French, Spanish, Italian, or Dutch.
 
 ## <ins>Fun Extras for Advanced Users</ins>
 
 ### Troubleshooting
 - If the game shows a message asking you to copy your assets, the assets folder is either missing or misplaced.
 - If the game closes without a message, check that you have the correct plug-ins installed.
-- `ux0:data/bookworm-classic/log.txt` is rewritten on every run. This can provide helpful data if the game isn't working on your system for whatever reason. Build with `BOOKWORM_DEBUG=ON` for more advanced GPU tracking and a memory/fps heartbeat.
-- For a fresh restart, delete the `ux0:data/bookworm-classic/save` folder.
+- `ux0:data/peggle/log.txt` is rewritten on every run. This can provide helpful data if the game isn't working on your system for whatever reason. Build with `PEGGLE_DEBUG=ON` for more advanced GPU tracking and a memory/fps heartbeat.
+- For a fresh restart, delete the `ux0:data/peggle/save` folder.
 
 ### Build Information
 Requires Docker. From the Bookworm-Classic GitHub folder:
 
-    sh vita/build.sh                    # release build -> build/BookwormVita.vpk
-    BOOKWORM_DEBUG=ON sh vita/build.sh    # same, with verbose diagnostics in log.txt
+    sh vita/build.sh                    # release build -> build/PeggleVita.vpk
+    PEGGLE_DEBUG=ON sh vita/build.sh    # same, with verbose diagnostics in log.txt
 
 `build.sh` rebuilds vitaGL from source (pinned commit, `NO_SPLASHSCREEN=1`) so the vitaGL logo does not appear.
-The version number lives in one place, `BOOKWORM_VITA_VERSION` in `platform/bookworm_version.h`.
+The version number lives in one place, `PEGGLE_VITA_VERSION` in `platform/peggle_version.h`.
