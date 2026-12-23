@@ -35,7 +35,7 @@ Credit to [aidrum](https://github.com/aidrum/peggle-enhanced) for the Peggle iOS
 | SELECT | Pauses the game. |
 | Left Stick | Aim the ball launcher. | 
 | Right Stick | Slowly aim the ball launcher. |
-| D-PAD | Another alternative option for aiming. Tap quickly for a nudge. |
+| D-PAD | Another option for aiming. Tap quickly for a nudge. |
 | L/R BUTTONS | Also slowly aims the ball launcher. |
 
 Current language options include English, French, Spanish, Italian, or Dutch.
