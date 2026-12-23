@@ -29,7 +29,7 @@ Credit to [aidrum](https://github.com/aidrum/peggle-enhanced) for the Peggle iOS
 | Touchscreen | Touchscreen controls explained in the in-game help section. |
 | CROSS (X) | Shoot the pegs! Also selects buttons. |
 | SQUARE | Activates fast forward (or slo-mo in replays). |
-| TRIANGLE | Activates zoom-in. Also saves replay videos. |
+| TRIANGLE | Activates zoom-in (or saves replay videos). |
 | CIRCLE | Views replays. Also back for navigation. |
 | START | Pauses the game. |
 | SELECT | Pauses the game. |
