@@ -15,7 +15,7 @@ Credit to [aidrum](https://github.com/aidrum/peggle-enhanced) for the Peggle iOS
 ## Installation Instructions
 - Download PeggleVita.vpk from the releases page.
 - Install the VPK using VitaShell.
-- Download the PeggleVita.zip folder to your PC/Mac.
+- Download the peggle-assets.zip folder to your PC/Mac.
   - Extracting the .zip folder gives a pre-formatted `peggle` folder.
   - Vita-specific modifications include added button prompt images.
 - Copy the folder to your PS Vita using a FTP or USB transfer into `ux0:data/`
