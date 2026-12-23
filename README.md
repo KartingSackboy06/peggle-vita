@@ -3,7 +3,7 @@ A PlayStation Vita port of Peggle and Peggle Nights.
 Not affiliated with PopCap, EA or Sony.
 
 <p align="center">
-  <img width="1275" height="355" alt="Peggle-Logo" src="https://github.com/user-attachments/assets/462651ac-60ab-4f79-bebf-405941fd00ec" />
+  <img height="230" alt="Peggle-Logo" src="https://github.com/user-attachments/assets/462651ac-60ab-4f79-bebf-405941fd00ec" />
 </p>
 
 Credit to [aidrum](https://github.com/aidrum/peggle-enhanced) for the Peggle iOS decompilation ported to MonoGame. This build translates the source code of Peggle Enhanced to C++ to be natively playable on the PlayStation Vita and adds custom button mapping and how to play adaptations to match these changes. Note that some there are some font incompatibility issues with languages other than English for extended Latin characters. Credit to [rinnegatamante](https://github.com/rinnegatamante/vitagl) for vitaGL.
