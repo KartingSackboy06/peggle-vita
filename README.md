@@ -47,6 +47,7 @@ Current language options include English, French, Spanish, Italian, or Dutch.
 - If the game closes without a message, check that you have the correct plug-ins installed.
 - `ux0:data/peggle/log.txt` is rewritten on every run. This can provide helpful data if the game isn't working on your system for whatever reason. Build with `PEGGLE_DEBUG=ON` for more advanced GPU tracking and a memory/fps heartbeat.
 - For a fresh restart, delete the `ux0:data/peggle/save` folder.
+- To reset your game settings, delete the `ux0:data/peggle/save/registry.txt` file.
 
 ### Build Information
 Requires Docker. From the Bookworm-Classic GitHub folder:
