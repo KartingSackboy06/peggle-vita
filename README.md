@@ -32,7 +32,7 @@ Credit to [aidrum](https://github.com/aidrum/peggle-enhanced) for the Peggle iOS
 | TRIANGLE | Activates zoom-in (or saves replays). |
 | CIRCLE | Views replays. Also back for navigation. |
 | START | Pauses the game. |
-| SELECT | Pauses the game. |
+| SELECT | Quits from the loading screen. |
 | Left Stick | Aim the ball launcher. | 
 | Right Stick | Slowly aim the ball launcher. |
 | D-PAD | Another option for aiming. Tap quickly for a nudge. |
