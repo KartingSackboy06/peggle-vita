@@ -10,7 +10,7 @@ Credit to [aidrum](https://github.com/aidrum/peggle-enhanced) for the Peggle iOS
 
 ## Installation Prerequisites
 - A Vita with HENkaku and [kubridge](https://github.com/bythos14/kubridge) installed, and `libshacccg.suprx`
-  (needed by vitaGL's runtime shader compiler).
+  (needed by vitaGL's runtime shader compiler)..
 
 ## Installation Instructions
 - Download PeggleVita.vpk from the releases page.
