@@ -20,7 +20,6 @@ Credit to [aidrum](https://github.com/aidrum/peggle-enhanced) for the Peggle iOS
   - Vita-specific modifications include added button prompt images.
 - Copy the folder to your PS Vita using a FTP or USB transfer into `ux0:data/`
 - Have fun! The game will play at 60 fps without overclocking.
-- Note: switching languages is the longest loading time in the game.
   
   
 ## Controls & Features
@@ -48,6 +47,7 @@ Current language options include English, French, Spanish, Italian, or Dutch.
 - `ux0:data/peggle/log.txt` is rewritten on every run. This can provide helpful data if the game isn't working on your system for whatever reason. Build with `PEGGLE_DEBUG=ON` for more advanced GPU tracking and a memory/fps heartbeat.
 - For a fresh restart, delete the `ux0:data/peggle/save` folder.
 - To reset your game settings, delete the `ux0:data/peggle/save/registry.txt` file.
+- Note: switching languages is the longest loading time in the game.
 
 ### Build Information
 Requires Docker. From the Bookworm-Classic GitHub folder:
